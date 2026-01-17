@@ -1,16 +1,32 @@
-## Hi there 👋
+## 👋 Hi, I'm **Luka Cortez**
 
-<!--
-**lukacortez/lukacortez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CTO & Co-Founder at **Sabre Labs** — building tools that help developers learn by **shipping real software**.
 
-Here are some ideas to get you started:
+### 🔭 Currently Working On
+- ⚙️ Educational blockchain ledgers (DB → Ganache → mainnet migration paths)
+- 🔐 Crypto primitives for EdTech gamification
+- 🧩 Fullstack learning environments using Docker + VSCode + Node + .NET
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Interests
+- Distributed systems
+- Developer Experience (DX)
+- Consensus protocols
+- AI for career coaching & language learning
+
+### 🛠️ Tech I Use A Lot
+- TypeScript, Node.js, Vue, .NET
+- PostgreSQL, Docker, Redis, NATS
+- Solidity, Web3.js/Web3.py, Nethereum
+
+### 📂 Repos You'll Find Here
+- MVPs that grow into real products
+- Educational repos for mentorship
+- System architecture notes & RFCs
+
+---
+
+📍 Based in **Kitchener/Waterloo, Canada**  
+🇨🇴 Originally from **Colombia**  
+💬 Languages: **ES / EN / PT (B1) / FR (A2)**  
+
+Always open for collaboration on **open education** & **developer tooling**.
